@@ -1,0 +1,18 @@
+HOTEL MIRADOR SEVILLA S.L.
+CIF: B41234567
+Calle San Fernando 12, 41004 Sevilla
+
+FACTURA N.º 2027-0412
+Fecha: 18/03/2027
+Cliente: Viaje Sol OOD, Sofía (Bulgaria)
+
+Concepto                      Uds.   Precio    Importe
+Habitación doble (noche)        3     95,00     285,00
+Desayuno buffet                 6      9,00      54,00
+Parking                         3     12,00      36,00
+
+Base imponible:   375,00 €
+IVA 10%:           37,50 €
+TOTAL:            412,50 €
+
+Pagado con tarjeta ****4417

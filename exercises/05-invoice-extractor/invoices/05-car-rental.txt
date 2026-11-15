@@ -1,0 +1,14 @@
+AUTOS DEL SUR S.A. — CIF A29876543 — Avda. de Andalucía 101, 29006 Málaga
+Factura: ADS-27-00871          Fecha emisión: 2 de abril de 2027
+Cliente: VIAJE SOL OOD
+
+Alquiler furgoneta 9 plazas, 7 días           7 x 145,00   =  1.015,00
+Seguro a todo riesgo                          7 x  18,00   =    126,00
+Silla infantil                                7 x   5,00   =     35,00
+Descuento agencia 10% (alquiler)              1 x -101,50  =   -101,50
+
+Base imponible                                                  1.074,50
+IVA 21%                                                           225,65
+TOTAL FACTURA                                                   1.300,15 €
+
+Estado: pagado por transferencia el 28/03/2027
