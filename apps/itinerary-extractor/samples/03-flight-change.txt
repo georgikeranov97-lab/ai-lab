@@ -1,0 +1,46 @@
+---------- Forwarded message ---------
+From: Vuela Ibérica <no-reply@vuelaiberica.es>
+Date: Tue, 2 Feb 2027 at 09:12
+Subject: Booking confirmed – RT4N8K
+
+Dear Stefan Kirov,
+
+OUTBOUND
+VI 3301   Sofia (SOF) → Valencia (VLC)
+Sat 15 May 2027   departs 08:00   arrives 10:20
+
+RETURN
+VI 3302   Valencia (VLC) → Sofia (SOF)
+Wed 19 May 2027   departs 21:10   arrives 01:30 (+1)
+
+Passenger: Stefan Kirov
+Booking reference: RT4N8K
+
+
+---------- Forwarded message ---------
+From: Hotel Mar Blau <reservas@hotelmarblau.es>
+Date: Tue, 2 Feb 2027 at 11:30
+Subject: Confirmación MB-3390
+
+Sr. Kirov, confirmamos su estancia:
+Hotel Mar Blau, Passeig de Neptú 18, 46011 València
+Entrada 15/05/2027 – Salida 19/05/2027
+Habitación individual, desayuno incluido.
+Reserva: MB-3390
+
+
+---------- Forwarded message ---------
+From: Vuela Ibérica <alerts@vuelaiberica.es>
+Date: Thu, 22 Apr 2027 at 16:05
+Subject: Schedule change for your booking RT4N8K
+
+Dear Stefan Kirov,
+
+we regret to inform you that the schedule of your flight has changed.
+
+VI 3301   Sofia (SOF) → Valencia (VLC)   Sat 15 May 2027
+OLD:  departs 08:00   arrives 10:20
+NEW:  departs 11:45   arrives 14:05
+
+Your return flight VI 3302 is not affected.
+No action is required if the new time suits you.

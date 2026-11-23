@@ -1,0 +1,45 @@
+---------- Forwarded message ---------
+From: Vuela Ibérica <no-reply@vuelaiberica.es>
+Date: Mon, 11 Jan 2027 at 10:15
+Subject: Booking confirmed – VX7K2P
+To: martin.kolev@example.com
+
+Dear Martin Kolev,
+
+Thank you for booking with Vuela Ibérica.
+
+OUTBOUND
+VI 2214   Sofia (SOF) → Madrid (MAD)
+Fri 12 March 2027   departs 06:40   arrives 09:10
+
+RETURN
+VI 2215   Madrid (MAD) → Sofia (SOF)
+Sun 14 March 2027   departs 19:25   arrives 23:50
+
+Passengers: Martin Kolev, Iva Koleva
+Booking reference: VX7K2P
+Baggage: 1 × 20 kg checked bag per passenger
+
+Online check-in opens 24 hours before departure.
+
+
+---------- Forwarded message ---------
+From: Hotel Plaza Sol Madrid <reservas@plazasolmadrid.es>
+Date: Mon, 11 Jan 2027 at 18:42
+Subject: Confirmación de reserva n.º PSM-48213
+
+Estimado Sr. Kolev:
+
+Le confirmamos su reserva en nuestro hotel.
+
+Hotel Plaza Sol
+Calle del Carmen 7, 28013 Madrid
+
+Llegada: viernes 12/03/2027 (a partir de las 14:00)
+Salida: domingo 14/03/2027 (antes de las 12:00)
+1 habitación doble – 2 adultos – desayuno incluido
+
+Localizador: PSM-48213
+
+¡Le esperamos!
+Recepción Hotel Plaza Sol

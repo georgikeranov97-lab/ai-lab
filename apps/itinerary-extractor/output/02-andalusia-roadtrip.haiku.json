@@ -1,0 +1,135 @@
+{
+  "tripName": "Андалусия, март 2027",
+  "travelers": [
+    "ELENA GEORGIEVA",
+    "PETAR GEORGIEV"
+  ],
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-28",
+  "segments": [
+    {
+      "type": "flight",
+      "id": "flight-1",
+      "confirmationCode": "QL8M2T",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "SB 517 Sofia (SOF) Malaga (AGP) 20MAR2027 07:15 09:45",
+      "airline": "SkyBridge Airlines",
+      "flightNumber": "SB 517",
+      "from": {
+        "city": "Sofia",
+        "code": "SOF"
+      },
+      "to": {
+        "city": "Malaga",
+        "code": "AGP"
+      },
+      "departure": "2027-03-20T07:15",
+      "arrival": "2027-03-20T09:45",
+      "passengers": [
+        "ELENA GEORGIEVA",
+        "PETAR GEORGIEV"
+      ]
+    },
+    {
+      "type": "car_rental",
+      "id": "car_rental-1",
+      "confirmationCode": "ADS-77120",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Pick-up: Málaga Airport (AGP), Terminal 3 – 20/03/2027 at 10:30",
+      "company": "Autos del Sur",
+      "pickUp": {
+        "location": "Málaga Airport (AGP), Terminal 3",
+        "time": "2027-03-20T10:30"
+      },
+      "dropOff": {
+        "location": "Málaga Airport (AGP), Terminal 3",
+        "time": "2027-03-28T15:30"
+      },
+      "carClass": "Group C – SEAT León or similar, manual"
+    },
+    {
+      "type": "hotel",
+      "id": "hotel-1",
+      "confirmationCode": "HA-20931",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Hotel Atarazanas, Calle Sagasta 4, 29005 Málaga Entrada: 20/03/2027 – Salida: 22/03/2027",
+      "name": "Hotel Atarazanas",
+      "city": "Málaga",
+      "address": "Calle Sagasta 4, 29005 Málaga",
+      "checkIn": "2027-03-20",
+      "checkOut": "2027-03-22",
+      "guests": 2,
+      "breakfastIncluded": false
+    },
+    {
+      "type": "hotel",
+      "id": "hotel-2",
+      "confirmationCode": "CDA-1187",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Le esperamos del lunes 22 al miércoles 24 de marzo de 2027",
+      "name": "Casa del Albaicín",
+      "city": "Granada",
+      "address": "Cuesta de San Gregorio 11, Granada",
+      "checkIn": "2027-03-22",
+      "checkOut": "2027-03-24",
+      "guests": 2,
+      "breakfastIncluded": true
+    },
+    {
+      "type": "activity",
+      "id": "activity-1",
+      "confirmationCode": "ALH-5531902",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Alhambra General – 2 personas Fecha de visita: martes 23 de marzo Hora de acceso a los Palacios Nazaríes: 10:30",
+      "name": "Alhambra General",
+      "city": "Granada",
+      "start": "2027-03-23T10:30",
+      "end": null
+    },
+    {
+      "type": "hotel",
+      "id": "hotel-3",
+      "confirmationCode": "GP-66420",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Check-in: Wednesday, 24 March 2027 (from 15:00) Check-out: Saturday, 27 March 2027 (until 11:00)",
+      "name": "Hotel Giralda Patio",
+      "city": "Seville",
+      "address": "Calle Mateos Gago 21, Seville",
+      "checkIn": "2027-03-24",
+      "checkOut": "2027-03-27",
+      "guests": 2,
+      "breakfastIncluded": true
+    },
+    {
+      "type": "flight",
+      "id": "flight-2",
+      "confirmationCode": "QL8M2T",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "SB 518 Malaga (AGP) Sofia (SOF) 28MAR2027 18:30 23:05",
+      "airline": "SkyBridge Airlines",
+      "flightNumber": "SB 518",
+      "from": {
+        "city": "Malaga",
+        "code": "AGP"
+      },
+      "to": {
+        "city": "Sofia",
+        "code": "SOF"
+      },
+      "departure": "2027-03-28T18:30",
+      "arrival": "2027-03-28T23:05",
+      "passengers": [
+        "ELENA GEORGIEVA",
+        "PETAR GEORGIEV"
+      ]
+    }
+  ],
+  "ignoredContent": []
+}

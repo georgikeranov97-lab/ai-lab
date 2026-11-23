@@ -1,0 +1,65 @@
+From: SkyBridge Airlines <tickets@skybridge-air.com>
+Subject: Your e-ticket – booking QL8M2T
+
+Passengers: ELENA GEORGIEVA, PETAR GEORGIEV
+
+Flight     From                  To                    Date         Dep.    Arr.
+SB 517     Sofia (SOF)           Malaga (AGP)          20MAR2027    07:15   09:45
+SB 518     Malaga (AGP)          Sofia (SOF)           28MAR2027    18:30   23:05
+
+Booking code: QL8M2T
+
+
+From: Autos del Sur <reservas@autosdelsur.es>
+Subject: Rental confirmation ADS-77120
+
+Hello Elena,
+your car is waiting for you!
+
+Pick-up:   Málaga Airport (AGP), Terminal 3 – 20/03/2027 at 10:30
+Drop-off:  Málaga Airport (AGP), Terminal 3 – 28/03/2027 at 15:30
+Car:       Group C – SEAT León or similar, manual
+Reservation number: ADS-77120
+
+Please bring your driving licence and a credit card in the driver's name.
+
+
+De: Hotel Atarazanas <info@hotelatarazanas.es>
+Asunto: Reserva confirmada – HA-20931
+
+Hotel Atarazanas, Calle Sagasta 4, 29005 Málaga
+Entrada: 20/03/2027 – Salida: 22/03/2027
+1 habitación doble, 2 huéspedes, sin desayuno
+Código de reserva: HA-20931
+
+
+De: Casa del Albaicín <reservas@casaalbaicin.com>
+Asunto: Su reserva en Granada
+
+Hola Elena:
+Gracias por elegirnos. Le esperamos del lunes 22 al miércoles 24 de marzo de 2027.
+Casa del Albaicín – Cuesta de San Gregorio 11, Granada
+Habitación doble con desayuno.
+Número de reserva: CDA-1187
+
+
+De: Alhambra y Generalife <noreply@tickets-alhambra.es>
+Asunto: Entradas Alhambra General
+
+Localizador: ALH-5531902
+Entrada: Alhambra General – 2 personas
+Fecha de visita: martes 23 de marzo
+Hora de acceso a los Palacios Nazaríes: 10:30
+Es imprescindible llegar 30 minutos antes con un documento de identidad.
+
+
+From: Hotel Giralda Patio <bookings@giraldapatio.com>
+Subject: Booking confirmation #GP-66420
+
+Dear Elena Georgieva,
+we are happy to confirm your stay at Hotel Giralda Patio, Calle Mateos Gago 21, Seville.
+
+Check-in:  Wednesday, 24 March 2027 (from 15:00)
+Check-out: Saturday, 27 March 2027 (until 11:00)
+Room: Double, 2 adults, breakfast included
+Confirmation number: GP-66420

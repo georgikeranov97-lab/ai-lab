@@ -1,0 +1,75 @@
+{
+  "tripName": "Мадрид, март 2027",
+  "travelers": [
+    "Martin Kolev",
+    "Iva Koleva"
+  ],
+  "startDate": "2027-03-12",
+  "endDate": "2027-03-14",
+  "segments": [
+    {
+      "type": "flight",
+      "id": "flight-1",
+      "confirmationCode": "VX7K2P",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "VI 2214 Sofia (SOF) → Madrid (MAD) Fri 12 March 2027 departs 06:40 arrives 09:10",
+      "airline": "Vuela Ibérica",
+      "flightNumber": "VI 2214",
+      "from": {
+        "city": "Sofia",
+        "code": "SOF"
+      },
+      "to": {
+        "city": "Madrid",
+        "code": "MAD"
+      },
+      "departure": "2027-03-12T06:40",
+      "arrival": "2027-03-12T09:10",
+      "passengers": [
+        "Martin Kolev",
+        "Iva Koleva"
+      ]
+    },
+    {
+      "type": "hotel",
+      "id": "hotel-1",
+      "confirmationCode": "PSM-48213",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "Hotel Plaza Sol Calle del Carmen 7, 28013 Madrid Llegada: viernes 12/03/2027",
+      "name": "Hotel Plaza Sol",
+      "city": "Madrid",
+      "address": "Calle del Carmen 7, 28013 Madrid",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-14",
+      "guests": 2,
+      "breakfastIncluded": true
+    },
+    {
+      "type": "flight",
+      "id": "flight-2",
+      "confirmationCode": "VX7K2P",
+      "confidence": "high",
+      "uncertainFields": [],
+      "sourceQuote": "VI 2215 Madrid (MAD) → Sofia (SOF) Sun 14 March 2027 departs 19:25 arrives 23:50",
+      "airline": "Vuela Ibérica",
+      "flightNumber": "VI 2215",
+      "from": {
+        "city": "Madrid",
+        "code": "MAD"
+      },
+      "to": {
+        "city": "Sofia",
+        "code": "SOF"
+      },
+      "departure": "2027-03-14T19:25",
+      "arrival": "2027-03-14T23:50",
+      "passengers": [
+        "Martin Kolev",
+        "Iva Koleva"
+      ]
+    }
+  ],
+  "ignoredContent": []
+}
