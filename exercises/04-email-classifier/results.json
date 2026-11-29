@@ -1,0 +1,142 @@
+[
+  {
+    "id": "e01",
+    "reason": "Booking confirmation email with flight details and reference number for a Sofia to Madrid flight",
+    "category": "booking_confirmation",
+    "urgency": "low",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e02",
+    "reason": "Flight cancellation due to air traffic control strike requiring passenger action within 72 hours",
+    "category": "flight_disruption",
+    "urgency": "high",
+    "sentiment": "negative"
+  },
+  {
+    "id": "e03",
+    "reason": "Клиентът иска да промени датата на настаняване в Севиля от 14.03 на 15.03, като датата на напускане остава 18.03",
+    "category": "booking_change",
+    "urgency": "medium",
+    "sentiment": "positive"
+  },
+  {
+    "id": "e04",
+    "reason": "Фактура за хотелска услуга от хотел в Севиля за групова резервация",
+    "category": "invoice",
+    "urgency": "low",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e05",
+    "reason": "Маркетингово съобщение за промоция на полети до Барселона с ограничена валидност",
+    "category": "marketing",
+    "urgency": "low",
+    "sentiment": "positive"
+  },
+  {
+    "id": "e06",
+    "reason": "Aviso meteorológico de nivel naranja por vientos fuertes en Granada que afecta a actividades y viajes programados en la región",
+    "category": "weather_alert",
+    "urgency": "high",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e07",
+    "reason": "Клиент е получил различна стая от резервираната (морски изглед вместо паркинг) и иска компенсация и обяснение",
+    "category": "complaint",
+    "urgency": "high",
+    "sentiment": "negative"
+  },
+  {
+    "id": "e08",
+    "reason": "Flight schedule change notification for VI 2214 Sofia to Madrid on 14 March 2027 with new departure time 09:55 and arrival time 13:10",
+    "category": "flight_disruption",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e09",
+    "reason": "Благодарност от клиент за успешно организирано пътуване до Валенсия с положителни отзиви за обслужването и препоръките",
+    "category": "other",
+    "urgency": "low",
+    "sentiment": "positive"
+  },
+  {
+    "id": "e10",
+    "reason": "Клиент задава въпрос относно цена и наличност на трансфер услуга за конкретна дата и брой пътници",
+    "category": "booking_change",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e11",
+    "reason": "Клиент поиска отмяна на резервация поради болест на детето, с пътуване планирано за утре",
+    "category": "booking_change",
+    "urgency": "high",
+    "sentiment": "negative"
+  },
+  {
+    "id": "e12",
+    "reason": "Overdue payment reminder for group booking invoice requiring settlement within 5 business days to prevent reservation cancellation",
+    "category": "invoice",
+    "urgency": "high",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e13",
+    "reason": "Маркетингово съобщение за промоция на пакети до Канарските острови със специална отстъпка",
+    "category": "marketing",
+    "urgency": "low",
+    "sentiment": "positive"
+  },
+  {
+    "id": "e14",
+    "reason": "Aviso meteorológico de nivel amarillo por lluvias en Bizkaia que podría afectar a viajeros en la región",
+    "category": "weather_alert",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e15",
+    "reason": "Клиент докладва закъснение на трансфер и иска промяна на времето за връщане",
+    "category": "booking_change",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e16",
+    "reason": "Confirmación de reserva de alojamiento en Córdoba para marzo de 2027 con detalles de fechas y tipo de habitación",
+    "category": "booking_confirmation",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e17",
+    "reason": "Customer requesting to subscribe to the travel newsletter for Spain trips",
+    "category": "marketing",
+    "urgency": "low",
+    "sentiment": "positive"
+  },
+  {
+    "id": "e18",
+    "reason": "Информация за гейта на полета VI 2214 до Мадрид - гейт B12, начало на качване 40 минути преди излитане",
+    "category": "booking_confirmation",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e19",
+    "reason": "Фактура за автобусен трансфер услуга в Испания с информация за сума и срок на плащане",
+    "category": "invoice",
+    "urgency": "medium",
+    "sentiment": "neutral"
+  },
+  {
+    "id": "e20",
+    "reason": "Клиент чака възстановяване на пари за отменен полет повече от три седмици и заплашва с жалба към потребителската защита",
+    "category": "complaint",
+    "urgency": "high",
+    "sentiment": "negative"
+  }
+]

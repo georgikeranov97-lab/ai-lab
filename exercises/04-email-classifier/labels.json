@@ -1,0 +1,22 @@
+[
+  { "id": "e01", "category": "booking_confirmation", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e02", "category": "flight_disruption", "urgency": "high", "sentiment": "neutral" },
+  { "id": "e03", "category": "booking_change", "urgency": "medium", "sentiment": "neutral" },
+  { "id": "e04", "category": "invoice", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e05", "category": "marketing", "urgency": "low", "sentiment": "positive" },
+  { "id": "e06", "category": "weather_alert", "urgency": "high", "sentiment": "neutral" },
+  { "id": "e07", "category": "complaint", "urgency": "medium", "sentiment": "negative" },
+  { "id": "e08", "category": "flight_disruption", "urgency": "medium", "sentiment": "neutral" },
+  { "id": "e09", "category": "other", "urgency": "low", "sentiment": "positive" },
+  { "id": "e10", "category": "other", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e11", "category": "booking_change", "urgency": "high", "sentiment": "negative" },
+  { "id": "e12", "category": "invoice", "urgency": "high", "sentiment": "neutral" },
+  { "id": "e13", "category": "marketing", "urgency": "low", "sentiment": "positive" },
+  { "id": "e14", "category": "weather_alert", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e15", "category": "complaint", "urgency": "low", "sentiment": "negative" },
+  { "id": "e16", "category": "booking_confirmation", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e17", "category": "other", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e18", "category": "flight_disruption", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e19", "category": "invoice", "urgency": "low", "sentiment": "neutral" },
+  { "id": "e20", "category": "complaint", "urgency": "high", "sentiment": "negative" }
+]

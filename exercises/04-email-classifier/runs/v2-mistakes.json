@@ -1,0 +1,93 @@
+[
+  {
+    "id": "e02",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "negative",
+    "reason": "Flight cancellation due to air traffic control strike requiring immediate passenger action"
+  },
+  {
+    "id": "e03",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Клиент иска да промени датата на настаняване в своята резервация"
+  },
+  {
+    "id": "e05",
+    "field": "sentiment",
+    "expected": "positive",
+    "got": "neutral",
+    "reason": "Промоционално съобщение за отстъпка на полети"
+  },
+  {
+    "id": "e07",
+    "field": "urgency",
+    "expected": "medium",
+    "got": "high",
+    "reason": "Клиент изразява недоволство от неправилно настаняване в хотел и иска компенсация"
+  },
+  {
+    "id": "e08",
+    "field": "urgency",
+    "expected": "medium",
+    "got": "high",
+    "reason": "Авиокомпанията уведомява за промяна на час на полет"
+  },
+  {
+    "id": "e10",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Клиент задава общ въпрос относно цена на трансфер, без да е свързано с конкретна резервация или оплакване"
+  },
+  {
+    "id": "e14",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Официално метеорологично предупреждение за жълто ниво поради дъжд в Биzkaia"
+  },
+  {
+    "id": "e15",
+    "field": "category",
+    "expected": "complaint",
+    "got": "booking_change",
+    "reason": "Клиент съобщава за закъснение на трансфер и иска промяна на час за връщането"
+  },
+  {
+    "id": "e15",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Клиент съобщава за закъснение на трансфер и иска промяна на час за връщането"
+  },
+  {
+    "id": "e15",
+    "field": "sentiment",
+    "expected": "negative",
+    "got": "neutral",
+    "reason": "Клиент съобщава за закъснение на трансфер и иска промяна на час за връщането"
+  },
+  {
+    "id": "e17",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Клиент иска да се абонира на бюлетин за пътувания до Испания"
+  },
+  {
+    "id": "e18",
+    "field": "category",
+    "expected": "flight_disruption",
+    "got": "booking_confirmation",
+    "reason": "Automatic gate and boarding information for scheduled flight"
+  },
+  {
+    "id": "e19",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Фактура за автобусен трансфер услуга"
+  }
+]

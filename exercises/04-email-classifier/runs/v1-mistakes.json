@@ -1,0 +1,121 @@
+[
+  {
+    "id": "e01",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Потвърждение на резервация с детайли за полета и референтен номер"
+  },
+  {
+    "id": "e02",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "negative",
+    "reason": "Flight cancellation notification due to air traffic control strike requiring passenger action within 72 hours"
+  },
+  {
+    "id": "e03",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Клиентът иска да промени датата на настаняване в Севиля от 14.03 на 15.03, като датата на напускане остава 18.03"
+  },
+  {
+    "id": "e07",
+    "field": "urgency",
+    "expected": "medium",
+    "got": "high",
+    "reason": "Клиент жалва се на неправилно настаняване в хотел - получил е стая с различен изглед от платения"
+  },
+  {
+    "id": "e08",
+    "field": "category",
+    "expected": "flight_disruption",
+    "got": "booking_change",
+    "reason": "Flight departure and arrival times have been changed, requiring passenger awareness of the new schedule"
+  },
+  {
+    "id": "e10",
+    "field": "category",
+    "expected": "other",
+    "got": "booking_change",
+    "reason": "Запитване относно цена и наличност на трансфер услуга от летище до хотел"
+  },
+  {
+    "id": "e10",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Запитване относно цена и наличност на трансфер услуга от летище до хотел"
+  },
+  {
+    "id": "e14",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Метеорологично предупреждение за жълто ниво поради очаквани валежи в региона Бискайя"
+  },
+  {
+    "id": "e15",
+    "field": "category",
+    "expected": "complaint",
+    "got": "booking_change",
+    "reason": "Клиент съобщава за закъснение на трансфер от летището и поставя запитване за промяна на времето на връщащия трансфер"
+  },
+  {
+    "id": "e15",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Клиент съобщава за закъснение на трансфер от летището и поставя запитване за промяна на времето на връщащия трансфер"
+  },
+  {
+    "id": "e15",
+    "field": "sentiment",
+    "expected": "negative",
+    "got": "neutral",
+    "reason": "Клиент съобщава за закъснение на трансфер от летището и поставя запитване за промяна на времето на връщащия трансфер"
+  },
+  {
+    "id": "e16",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Потвърждение на резервация в хостел с детайли за престоя"
+  },
+  {
+    "id": "e17",
+    "field": "category",
+    "expected": "other",
+    "got": "marketing",
+    "reason": "Потребител желае да се абонира на информационен бюлетин за пътни предложения"
+  },
+  {
+    "id": "e17",
+    "field": "sentiment",
+    "expected": "neutral",
+    "got": "positive",
+    "reason": "Потребител желае да се абонира на информационен бюлетин за пътни предложения"
+  },
+  {
+    "id": "e18",
+    "field": "category",
+    "expected": "flight_disruption",
+    "got": "booking_confirmation",
+    "reason": "Информация за гейта и време на борд за полет VI 2214"
+  },
+  {
+    "id": "e18",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Информация за гейта и време на борд за полет VI 2214"
+  },
+  {
+    "id": "e19",
+    "field": "urgency",
+    "expected": "low",
+    "got": "medium",
+    "reason": "Фактура за автобусен трансфер услуга"
+  }
+]
